@@ -1,7 +1,7 @@
 import java.util.Scanner;
 import java.util.ArrayList;
 public class StudentList {
-    public static void main(String args[])
+    public static void main(String args[]) 
     {
         ArrayList<String>student=new ArrayList<>();
         System.out.println("Enter the number of students :");
