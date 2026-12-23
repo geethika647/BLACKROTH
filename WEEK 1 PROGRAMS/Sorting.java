@@ -4,7 +4,8 @@ import java.util.Collections;
 import java.util.Scanner;
 
 public class Sorting {
-    public static void main(String[] args) {
+    public static void main(String[] args) 
+    {
         Scanner sc = new Scanner(System.in);
         ArrayList<String> students = new ArrayList<>();
         System.out.println("Enter number of students:");
