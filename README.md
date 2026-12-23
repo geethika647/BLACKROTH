@@ -22,14 +22,14 @@ Topics Covered
 Here's a descriptive name for each program:
 
 File	Program name	What it does
--Array.java	      Sum of Array Elements	Reads n numbers into an array and prints their total
--Data.java      	  Student Records using HashMap	Stores student IDs with names and prints them
--Loops.java	      Largest of Three Numbers	Uses if-else to find the biggest of three values
--Operators.java	  Arithmetic Operations	Adds, subtracts, multiplies, divides and finds the remainder
--Sorting.java	    Sort Student Names	Sorts names alphabetically using an Array List
--StudentList.java	 Student Name List	Stores names in an Array List and displays them
--UniqueNumbers.java	Remove Duplicate Numbers	Uses a HashSet to keep only unique numbers
--Whileloop.java	    Reverse a Number	Reverses the digits using a while loop
+- Array.java	      Sum of Array Elements	Reads n numbers into an array and prints their total
+- Data.java      	  Student Records using HashMap	Stores student IDs with names and prints them
+- Loops.java	      Largest of Three Numbers	Uses if-else to find the biggest of three values
+- Operators.java	  Arithmetic Operations	Adds, subtracts, multiplies, divides and finds the remainder
+- Sorting.java	    Sort Student Names	Sorts names alphabetically using an Array List
+- StudentList.java	 Student Name List	Stores names in an Array List and displays them
+- UniqueNumbers.java	Remove Duplicate Numbers	Uses a HashSet to keep only unique numbers
+- Whileloop.java	    Reverse a Number	Reverses the digits using a while loop
 ## How to Run the Programs
 
 1. Install JDK 17 on your system.
