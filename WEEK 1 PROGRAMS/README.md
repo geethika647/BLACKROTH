@@ -1,6 +1,6 @@
 - **Java Task 1**
 **About the Task 1**
-This repository contains  Java programs developed to practise and understand core Java concepts.
+This repository contains  Java programs developed to practice and understand core Java concepts. 
 
 **Development Environment**
 Programming Language: Java
