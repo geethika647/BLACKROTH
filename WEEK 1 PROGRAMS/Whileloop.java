@@ -8,8 +8,7 @@ Scanner sc=new Scanner(System.in);
       int rev=0;
       while(a!=0)
       {
-       
-        rev=rev*10+a%10;
+       rev=rev*10+a%10;
         a=a/10;
       }
       System.out.println(rev);
